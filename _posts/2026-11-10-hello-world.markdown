@@ -8,4 +8,4 @@ mathjax: true
 
 My first post. Inspired by Andrei Karpathy.
 
-Want to share with everyone my journey and shi. 
+Want to share with everyone my errors and mistakes.  
